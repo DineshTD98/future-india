@@ -1,0 +1,54 @@
+*
+{
+    background-color: azure;
+}
+.formhead img
+{
+    width: 1300px;
+    height: 600px;
+}
+.formquote p
+{
+    font-size: 30px;
+    text-align: center;
+    color: rgb(13, 11, 168);
+    font-weight: bold;
+}
+.navbar
+{
+    text-align: center;
+    border: 2px solid;
+    display: flex;
+    justify-content: space-evenly;
+   
+    background-color: blanchedalmond;
+   
+}
+.navbar a
+{
+    text-decoration: none;
+    font-size: 25px;
+    color: black;
+    font-weight: bold; 
+     background-color: blanchedalmond;
+
+}
+.sectionpara1
+{
+    font-size: 25px;
+    text-indent: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
+}
+.ques
+{
+    text-align: center;
+}
+.ques input
+{
+    width: 150px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: rgb(64, 177, 23);
+    font-size: larger;
+}
